@@ -1,0 +1,25 @@
+
+{
+  "schemaVersion": 1,
+  "id": "apex_nine_powers",
+  "version": "${version}",
+  "name": "Apex Nine: Powers Unleashed",
+  "description": "Discover 16 elemental and supernatural powers, explore floating islands, defeat guardians, and challenge Eddie in the Second End.",
+  "authors": [
+    "Apex Nine"
+  ],
+  "contact": {},
+  "license": "All Rights Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.apexnine.powers.ApexNinePowers"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
